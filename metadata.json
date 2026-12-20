@@ -1,0 +1,6 @@
+{
+  "name": "Aman Cooling",
+  "description": "100% offline-first water plant attendance, daily jar delivery tracking, monthly billing, PDF/PNG bill slips, and JSON/CSV backup for Aman Cooling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
